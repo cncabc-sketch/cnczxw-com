@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [发那科加工中心操作与编程精讲（57 节）：从面板操作到复杂案例，手工编程全流程，送仿真软件](https://www.cnczxw.com/fanuc-machining-center-operation-programming.html)
+
+<a href="https://www.cnczxw.com/fanuc-machining-center-operation-programming.html" target="_blank" title="发那科加工中心操作与编程精讲（57 节）：从面板操作到复杂案例，手工编程全流程，送仿真软件">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/11/cover-fanuc-machining-center-operation-programming.jpg" width="300" alt="发那科加工中心操作与编程精讲（57 节）：从面板操作到复杂案例，手工编程全流程，送仿真软件 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：加工中心教程
+* **📅 更新时间**：2026-11-29
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/fanuc-machining-center-operation-programming.html)**
+
+---
+
 ### 📌 [西门子 828D 操作全套视频教程（40 节）：SINUMERIK Operate 基本操作全覆盖，送 35 份 840D 培训讲义](https://www.cnczxw.com/siemens-828d-operation.html)
 
 <a href="https://www.cnczxw.com/siemens-828d-operation.html" target="_blank" title="西门子 828D 操作全套视频教程（40 节）：SINUMERIK Operate 基本操作全覆盖，送 35 份 840D 培训讲义">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [三菱 FX3U PLC 编程入门视频教程（53 节）：从继电器电路到触摸屏控制，送 GX Works2 软件＋编程手册](https://www.cnczxw.com/mitsubishi-fx3u-plc-programming.html)
-
-<a href="https://www.cnczxw.com/mitsubishi-fx3u-plc-programming.html" target="_blank" title="三菱 FX3U PLC 编程入门视频教程（53 节）：从继电器电路到触摸屏控制，送 GX Works2 软件＋编程手册">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/11/cover-mitsubishi-fx3u-plc-programming.jpg" width="300" alt="三菱 FX3U PLC 编程入门视频教程（53 节）：从继电器电路到触摸屏控制，送 GX Works2 软件＋编程手册 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：机械软件教程
-* **📅 更新时间**：2026-11-28
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mitsubishi-fx3u-plc-programming.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[机械软件教程]** 三菱 FX3U PLC 编程入门视频教程（53 节）：从继电器电路到触摸屏控制，送 GX Works2 软件＋编程手册 | `#CNC干货` | 2026-11-28 | [阅读原文](https://www.cnczxw.com/mitsubishi-fx3u-plc-programming.html) |
 | **[UG五轴后处理避坑录]** G68.2 倾斜面加工：FANUC 五轴最容易翻车的一步 | `#CNC干货` | 2026-11-28 | [阅读原文](https://www.cnczxw.com/g68-2-qingxiemian-jiagong-fanuc-wuzhou-fanche.html) |
 | **[三菱系统维修]** ¥99 学 8 套操机：三轴·四轴·车床·车铣·走心机全包 | `#CNC干货` | 2026-11-28 | [阅读原文](https://www.cnczxw.com/cnc-operation-bundle.html) |
 | **[UG NX 教程]** UG NX 2412 三轴四轴五轴编程视频教程（带素材）：送 NX 2412 安装包 | `#CNC干货` | 2026-11-27 | [阅读原文](https://www.cnczxw.com/ug-nx-2412-5axis-programming.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 12款-千分尺-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-28 | [阅读原文](https://www.cnczxw.com/stp-drawing-18.html) |
 | **[其他软件练习图档]** 10款 变形金刚-3D图档(SW+STP格式)下载 | `#STP模型` `#机械图档` | 2026-08-28 | [阅读原文](https://www.cnczxw.com/stp-drawing-16.html) |
 | **[其他软件练习图档]** 4款 中国象棋 3D图档(SW+STP格式)下载 | `#STP模型` `#机械图档` | 2026-08-27 | [阅读原文](https://www.cnczxw.com/stp-drawing-41.html) |
-| **[其他软件练习图档]** 3款-毛主席雕塑模型(STP格式)下载 | `#STP模型` `#机械图档` | 2026-08-27 | [阅读原文](https://www.cnczxw.com/stp-drawing-40.html) |
