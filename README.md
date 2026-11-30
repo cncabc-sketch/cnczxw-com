@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [PowerMill 2012 模具编程大全套视频教程（108 节）：基础精讲＋汽车模具进阶＋高速铣＋3+2 定向加工](https://www.cnczxw.com/powermill-2012-mold-complete.html)
+
+<a href="https://www.cnczxw.com/powermill-2012-mold-complete.html" target="_blank" title="PowerMill 2012 模具编程大全套视频教程（108 节）：基础精讲＋汽车模具进阶＋高速铣＋3+2 定向加工">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/11/cover-powermill-2012-mold-complete.jpg" width="300" alt="PowerMill 2012 模具编程大全套视频教程（108 节）：基础精讲＋汽车模具进阶＋高速铣＋3+2 定向加工 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：PowerMill 教程
+* **📅 更新时间**：2026-11-30
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/powermill-2012-mold-complete.html)**
+
+---
+
 ### 📌 [加工中心维修调试全套教程：620 个主轴维修实录 + 642 份维修资料 + 机械装配课 + FANUC 3210 工具](https://www.cnczxw.com/spindle-repair-bundle.html)
 
 <a href="https://www.cnczxw.com/spindle-repair-bundle.html" target="_blank" title="加工中心维修调试全套教程：620 个主轴维修实录 + 642 份维修资料 + 机械装配课 + FANUC 3210 工具">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [西门子 828D 操作全套视频教程（40 节）：SINUMERIK Operate 基本操作全覆盖，送 35 份 840D 培训讲义](https://www.cnczxw.com/siemens-828d-operation.html)
-
-<a href="https://www.cnczxw.com/siemens-828d-operation.html" target="_blank" title="西门子 828D 操作全套视频教程（40 节）：SINUMERIK Operate 基本操作全覆盖，送 35 份 840D 培训讲义">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/11/cover-siemens-828d-operation.jpg" width="300" alt="西门子 828D 操作全套视频教程（40 节）：SINUMERIK Operate 基本操作全覆盖，送 35 份 840D 培训讲义 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：加工中心教程
-* **📅 更新时间**：2026-11-28
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/siemens-828d-operation.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[加工中心教程]** 西门子 828D 操作全套视频教程（40 节）：SINUMERIK Operate 基本操作全覆盖，送 35 份 840D 培训讲义 | `#CNC干货` | 2026-11-28 | [阅读原文](https://www.cnczxw.com/siemens-828d-operation.html) |
 | **[数控车床教程]** 数控车床操机及编程视频教程（19 节）：从零基础到精通，每讲带仿真实例，送斯沃仿真软件 | `#CNC干货` | 2026-11-28 | [阅读原文](https://www.cnczxw.com/cnc-lathe-operation-programming.html) |
 | **[机械软件教程]** 三菱 FX3U PLC 编程入门视频教程（53 节）：从继电器电路到触摸屏控制，送 GX Works2 软件＋编程手册 | `#CNC干货` | 2026-11-28 | [阅读原文](https://www.cnczxw.com/mitsubishi-fx3u-plc-programming.html) |
 | **[UG五轴后处理避坑录]** G68.2 倾斜面加工：FANUC 五轴最容易翻车的一步 | `#CNC干货` | 2026-11-28 | [阅读原文](https://www.cnczxw.com/g68-2-qingxiemian-jiagong-fanuc-wuzhou-fanche.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 18款-弹弓石弩弹射器-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-28 | [阅读原文](https://www.cnczxw.com/stp-drawing-19.html) |
 | **[其他软件练习图档]** 15款-五轴塔堆-自定心虎钳-夹具模型(STP格式)下载 | `#STP模型` `#多轴加工` `#工装夹具` `#机械图档` | 2026-08-28 | [阅读原文](https://www.cnczxw.com/stp-fixture-machine-drawing.html) |
 | **[其他软件练习图档]** 12款-千分尺-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-28 | [阅读原文](https://www.cnczxw.com/stp-drawing-18.html) |
-| **[其他软件练习图档]** 10款 变形金刚-3D图档(SW+STP格式)下载 | `#STP模型` `#机械图档` | 2026-08-28 | [阅读原文](https://www.cnczxw.com/stp-drawing-16.html) |
