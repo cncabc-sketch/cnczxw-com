@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档](https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html)
+
+<a href="https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html" target="_blank" title="Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-mastercam-x9-4axis-5axis-files.jpg" width="300" alt="Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：Mastercam 教程
+* **📅 更新时间**：2026-12-03
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html)**
+
+---
+
 ### 📌 [后处理报警别慌：按这个顺序排查](https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html)
 
 <a href="https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html" target="_blank" title="后处理报警别慌：按这个顺序排查">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记](https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html)
-
-<a href="https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html" target="_blank" title="Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/11/cover-mastercam-2025-smart-comprehensive.jpg" width="300" alt="Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：Mastercam 教程
-* **📅 更新时间**：2026-12-03
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[Mastercam 教程]** Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html) |
 | **[UG NX 教程]** UG NX 10 二次开发视频教程（唐康林）：21 章系统精讲，送配套源码＋NX 10.0 安装包 | `#CNC干货` | 2026-12-02 | [阅读原文](https://www.cnczxw.com/ug-nx10-secondary-development.html) |
 | **[PowerMill 教程]** PowerMill 2017 四轴圆雕石雕视频教程：龙柱·佛像·人物浮雕案例，送安装包与四轴后处理 | `#CNC干货` | 2026-12-02 | [阅读原文](https://www.cnczxw.com/powermill-2017-4axis-carving.html) |
 | **[UG NX 教程]** UG 四轴五轴高级教程（19 节视频＋30 个练习素材）：四轴五轴进阶实战，素材同步跟练 | `#CNC干货` | 2026-12-02 | [阅读原文](https://www.cnczxw.com/ug-4axis-5axis-advanced.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 25款丝锥+攻牙扳手3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/stp-drawing-36.html) |
 | **[mastercam练习图档]** 25款-Mastercam2022-五金非标件3+2刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-6.html) |
 | **[其他软件练习图档]** 20款-格斗弯刀-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/stp-drawing-34.html) |
-| **[其他软件练习图档]** 20款-挖掘机3d模型(STP格式)-第一弹下载 | `#STP模型` `#机械图档` | 2026-08-29 | [阅读原文](https://www.cnczxw.com/stp-drawing-33.html) |
