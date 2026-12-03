@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记](https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html)
+
+<a href="https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html" target="_blank" title="Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/11/cover-mastercam-2025-smart-comprehensive.jpg" width="300" alt="Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：Mastercam 教程
+* **📅 更新时间**：2026-12-03
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html)**
+
+---
+
 ### 📌 [UG NX 10 二次开发视频教程（唐康林）：21 章系统精讲，送配套源码＋NX 10.0 安装包](https://www.cnczxw.com/ug-nx10-secondary-development.html)
 
 <a href="https://www.cnczxw.com/ug-nx10-secondary-development.html" target="_blank" title="UG NX 10 二次开发视频教程（唐康林）：21 章系统精讲，送配套源码＋NX 10.0 安装包">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [UG 四轴五轴高级教程（19 节视频＋30 个练习素材）：四轴五轴进阶实战，素材同步跟练](https://www.cnczxw.com/ug-4axis-5axis-advanced.html)
-
-<a href="https://www.cnczxw.com/ug-4axis-5axis-advanced.html" target="_blank" title="UG 四轴五轴高级教程（19 节视频＋30 个练习素材）：四轴五轴进阶实战，素材同步跟练">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-ug-4axis-5axis-advanced.jpg" width="300" alt="UG 四轴五轴高级教程（19 节视频＋30 个练习素材）：四轴五轴进阶实战，素材同步跟练 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：UG NX 教程
-* **📅 更新时间**：2026-12-02
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug-4axis-5axis-advanced.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[UG NX 教程]** UG 四轴五轴高级教程（19 节视频＋30 个练习素材）：四轴五轴进阶实战，素材同步跟练 | `#CNC干货` | 2026-12-02 | [阅读原文](https://www.cnczxw.com/ug-4axis-5axis-advanced.html) |
 | **[PowerMill 教程]** PowerMill 2015 五轴汽车模具编程高级视频教程（111 节）：整套模具实战，带配套图档 | `#CNC干货` | 2026-12-01 | [阅读原文](https://www.cnczxw.com/powermill-2015-5axis-auto-mold.html) |
 | **[FANUC系统维修]** ¥78 学 3 套维修：主轴维修实录 + FANUC 维修基础 + PMC 维修教程 | `#CNC干货` | 2026-11-30 | [阅读原文](https://www.cnczxw.com/cnc-repair-bundle.html) |
 | **[PowerMill 教程]** PowerMill 2012 模具编程大全套视频教程（108 节）：基础精讲＋汽车模具进阶＋高速铣＋3+2 定向加工 | `#CNC干货` | 2026-11-30 | [阅读原文](https://www.cnczxw.com/powermill-2012-mold-complete.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 20款-挖掘机3d模型(STP格式)-第一弹下载 | `#STP模型` `#机械图档` | 2026-08-29 | [阅读原文](https://www.cnczxw.com/stp-drawing-33.html) |
 | **[其他软件练习图档]** 20款-复合弓-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-29 | [阅读原文](https://www.cnczxw.com/stp-drawing-32.html) |
 | **[其他软件练习图档]** 20款-军刺-刺刀-短刃3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-29 | [阅读原文](https://www.cnczxw.com/stp-drawing-31.html) |
-| **[hypermill练习图档]** 20款-hypermill-壹刀流刀路-工艺图档下载 | `#hypermill图档` `#刀路图档` `#多轴刀路` `#多轴加工` `#机械图档` | 2026-08-29 | [阅读原文](https://www.cnczxw.com/hypermill-toolpath-drawing.html) |
