@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [西门子五轴车铣复合进阶课视频教程（27节）：调试＋工艺双线，节节配课件](https://www.cnczxw.com/siemens-5axis-turn-mill-advanced.html)
+
+<a href="https://www.cnczxw.com/siemens-5axis-turn-mill-advanced.html" target="_blank" title="西门子五轴车铣复合进阶课视频教程（27节）：调试＋工艺双线，节节配课件">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-siemens-5axis-turn-mill-advanced.jpg" width="300" alt="西门子五轴车铣复合进阶课视频教程（27节）：调试＋工艺双线，节节配课件 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：加工中心教程
+* **📅 更新时间**：2026-12-04
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/siemens-5axis-turn-mill-advanced.html)**
+
+---
+
 ### 📌 [Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全](https://www.cnczxw.com/mastercam-91-complete.html)
 
 <a href="https://www.cnczxw.com/mastercam-91-complete.html" target="_blank" title="Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档](https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html)
-
-<a href="https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html" target="_blank" title="Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-mastercam-x9-4axis-5axis-files.jpg" width="300" alt="Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：Mastercam 教程
-* **📅 更新时间**：2026-12-03
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[Mastercam 教程]** Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html) |
 | **[UG五轴后处理避坑录]** 后处理报警别慌：按这个顺序排查 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html) |
 | **[UG五轴后处理避坑录]** TCL 后处理：Post Builder 之外的另一条路 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/tcl-houchuli-post-builder-zhiwai.html) |
 | **[Mastercam 教程]** Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 28款-铣刀3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-31 | [阅读原文](https://www.cnczxw.com/stp-drawing-38.html) |
 | **[其他软件练习图档]** 28款-瑞士军刀-蝴蝶刀-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/stp-drawing-37.html) |
 | **[mastercam练习图档]** 28套-Mastercam2022薄壁壳体类-完整刀路工艺图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-7.html) |
-| **[其他软件练习图档]** 25款丝锥+攻牙扳手3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/stp-drawing-36.html) |
