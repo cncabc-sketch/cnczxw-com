@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全](https://www.cnczxw.com/mastercam-91-complete.html)
+
+<a href="https://www.cnczxw.com/mastercam-91-complete.html" target="_blank" title="Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-mastercam-91-complete.jpg" width="300" alt="Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：Mastercam 教程
+* **📅 更新时间**：2026-12-04
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mastercam-91-complete.html)**
+
+---
+
 ### 📌 [Mastercam 后处理入门视频教程_后处理调试_机床定义_变量应用](https://www.cnczxw.com/mastercam-postprocessor-intro.html)
 
 <a href="https://www.cnczxw.com/mastercam-postprocessor-intro.html" target="_blank" title="Mastercam 后处理入门视频教程_后处理调试_机床定义_变量应用">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [后处理报警别慌：按这个顺序排查](https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html)
-
-<a href="https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html" target="_blank" title="后处理报警别慌：按这个顺序排查">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/11/cover-alarm-site.png" width="300" alt="后处理报警别慌：按这个顺序排查 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：UG五轴后处理避坑录
-* **📅 更新时间**：2026-12-03
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[UG五轴后处理避坑录]** 后处理报警别慌：按这个顺序排查 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html) |
 | **[UG五轴后处理避坑录]** TCL 后处理：Post Builder 之外的另一条路 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/tcl-houchuli-post-builder-zhiwai.html) |
 | **[Mastercam 教程]** Mastercam 2025 智能综合应用课视频教程（26 节）：四轴·五轴综合案例实战，配练习素材与课程笔记 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/mastercam-2025-smart-comprehensive.html) |
 | **[UG NX 教程]** UG NX 10 二次开发视频教程（唐康林）：21 章系统精讲，送配套源码＋NX 10.0 安装包 | `#CNC干货` | 2026-12-02 | [阅读原文](https://www.cnczxw.com/ug-nx10-secondary-development.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 28款-瑞士军刀-蝴蝶刀-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/stp-drawing-37.html) |
 | **[mastercam练习图档]** 28套-Mastercam2022薄壁壳体类-完整刀路工艺图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-7.html) |
 | **[其他软件练习图档]** 25款丝锥+攻牙扳手3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/stp-drawing-36.html) |
-| **[mastercam练习图档]** 25款-Mastercam2022-五金非标件3+2刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-6.html) |
