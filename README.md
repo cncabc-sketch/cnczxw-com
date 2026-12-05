@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [300套-UG四轴五轴带完整刀路图档](https://www.cnczxw.com/300-ug-4axis-5axis-toolpath-drawings.html)
+
+<a href="https://www.cnczxw.com/300-ug-4axis-5axis-toolpath-drawings.html" target="_blank" title="300套-UG四轴五轴带完整刀路图档">
+  
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：UG NX 教程
+* **📅 更新时间**：2026-12-05
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/300-ug-4axis-5axis-toolpath-drawings.html)**
+
+---
+
 ### 📌 [Mastercam X6 视频教程：造型＋编程＋后处理修改＋宏](https://www.cnczxw.com/mastercam-x6-course.html)
 
 <a href="https://www.cnczxw.com/mastercam-x6-course.html" target="_blank" title="Mastercam X6 视频教程：造型＋编程＋后处理修改＋宏">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全](https://www.cnczxw.com/mastercam-91-complete.html)
-
-<a href="https://www.cnczxw.com/mastercam-91-complete.html" target="_blank" title="Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-mastercam-91-complete.jpg" width="300" alt="Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：Mastercam 教程
-* **📅 更新时间**：2026-12-04
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mastercam-91-complete.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[Mastercam 教程]** Mastercam 9.1 三轴四轴五轴大全套视频教程（约 168 节）：含李工五轴编程，送 9.1 安装包与后处理大全 | `#CNC干货` | 2026-12-04 | [阅读原文](https://www.cnczxw.com/mastercam-91-complete.html) |
 | **[Mastercam 教程]** Mastercam 后处理入门视频教程_后处理调试_机床定义_变量应用 | `#mastercam后处理教程` `#mastercam教程` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/mastercam-postprocessor-intro.html) |
 | **[Mastercam 教程]** Mastercam X9 四轴五轴教程：四轴 30 节视频精讲＋五轴 28 讲全套图档 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/mastercam-x9-4axis-5axis-files.html) |
 | **[UG五轴后处理避坑录]** 后处理报警别慌：按这个顺序排查 | `#CNC干货` | 2026-12-03 | [阅读原文](https://www.cnczxw.com/houchuli-baojing-an-shunxu-paicha.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 40款-HSM案例刀路图档下载-极具参考价值下载 | `#机械图档` | 2026-08-31 | [阅读原文](https://www.cnczxw.com/drawing-files-12.html) |
 | **[其他软件练习图档]** 30款-游标卡尺3d模型(STP格式)下载 | `#STP模型` `#机械图档` | 2026-08-31 | [阅读原文](https://www.cnczxw.com/stp-drawing-39.html) |
 | **[其他软件练习图档]** 28款-铣刀3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-31 | [阅读原文](https://www.cnczxw.com/stp-drawing-38.html) |
-| **[其他软件练习图档]** 28款-瑞士军刀-蝴蝶刀-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-08-30 | [阅读原文](https://www.cnczxw.com/stp-drawing-37.html) |
