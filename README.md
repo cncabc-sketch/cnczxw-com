@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包](https://www.cnczxw.com/cimatron-14-multiaxis.html)
+
+<a href="https://www.cnczxw.com/cimatron-14-multiaxis.html" target="_blank" title="Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-cimatron-14-multiaxis.jpg" width="300" alt="Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：Cimatron 教程
+* **📅 更新时间**：2026-12-08
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/cimatron-14-multiaxis.html)**
+
+---
+
 ### 📌 [mastercam产品零件、加工工艺实战视频教程](https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html)
 
 <a href="https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html" target="_blank" title="mastercam产品零件、加工工艺实战视频教程">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [机械设计公差训练营课程 尺寸 / 形位公差 / 公差原则 / 尺寸链全解析](https://www.cnczxw.com/mechanical-design-tolerance-training.html)
-
-<a href="https://www.cnczxw.com/mechanical-design-tolerance-training.html" target="_blank" title="机械设计公差训练营课程 尺寸 / 形位公差 / 公差原则 / 尺寸链全解析">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/835-cover.jpg" width="300" alt="机械设计公差训练营课程 尺寸 / 形位公差 / 公差原则 / 尺寸链全解析 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#公差原则 #公差训练营 #尺寸公差 #尺寸链解算 #形位公差 #机械公差培训 #机械设计公差课程
-* **📂 分类**：SolidWorks 教程
-* **📅 更新时间**：2026-12-06
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mechanical-design-tolerance-training.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[SolidWorks 教程]** 机械设计公差训练营课程 尺寸 / 形位公差 / 公差原则 / 尺寸链全解析 | `#公差原则` `#公差训练营` `#尺寸公差` `#尺寸链解算` `#形位公差` `#机械公差培训` `#机械设计公差课程` | 2026-12-06 | [阅读原文](https://www.cnczxw.com/mechanical-design-tolerance-training.html) |
 | **[Mastercam 教程]** Mastercam 2022 动态加工视频教程（9 节）：动态开粗·动态铣削·动态车削，送 2022 安装包与后处理 | `#CNC干货` | 2026-12-06 | [阅读原文](https://www.cnczxw.com/mastercam-2022-dynamic-machining.html) |
 | **[UG NX 教程]** 300套-UG四轴五轴带完整刀路图档 | `#CNC干货` | 2026-12-05 | [阅读原文](https://www.cnczxw.com/300-ug-4axis-5axis-toolpath-drawings.html) |
 | **[Mastercam 教程]** Mastercam X6 视频教程：造型＋编程＋后处理修改＋宏 | `#CNC干货` | 2026-12-05 | [阅读原文](https://www.cnczxw.com/mastercam-x6-course.html) |
@@ -158,4 +159,3 @@
 | **[hypermill练习图档]** 50款-车床刀具+刀片模型(STP+hypermill格式)下载 | `#hypermill图档` `#STP模型` `#刀路图档` `#多轴刀路` `#多轴加工` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/hypermill-stp-drawing.html) |
 | **[其他软件练习图档]** 50款-气缸-液压缸-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/stp-drawing-42.html) |
 | **[UG练习图档]** 50套-UG12压铸模具图档下载 | `#NX刀路` `#UG图档` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/ug-drawing-files-29.html) |
-| **[其他软件练习图档]** 49款-BT40刀柄-热缩-强力-钻套-铣刀3D图档下载 | `#机械图档` | 2026-08-31 | [阅读原文](https://www.cnczxw.com/case-6.html) |
