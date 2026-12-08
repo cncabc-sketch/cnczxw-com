@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [UGNX12机床仿真与搭建视频教程](https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html)
+
+<a href="https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html" target="_blank" title="UGNX12机床仿真与搭建视频教程">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/956-cover.png" width="300" alt="UGNX12机床仿真与搭建视频教程 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#UG 机床代码仿真 #UG 机床仿真 #UG 机床搭建
+* **📂 分类**：UG NX 教程
+* **📅 更新时间**：2026-12-08
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html)**
+
+---
+
 ### 📌 [原价99元的AutoCAD2023零基础入门到精通视频教程](https://www.cnczxw.com/autocad2023-beginner-to-mastery.html)
 
 <a href="https://www.cnczxw.com/autocad2023-beginner-to-mastery.html" target="_blank" title="原价99元的AutoCAD2023零基础入门到精通视频教程">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [mastercam产品零件、加工工艺实战视频教程](https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html)
-
-<a href="https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html" target="_blank" title="mastercam产品零件、加工工艺实战视频教程">
-  
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#mastercam视频教程
-* **📂 分类**：Mastercam 教程
-* **📅 更新时间**：2026-12-07
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[Mastercam 教程]** mastercam产品零件、加工工艺实战视频教程 | `#mastercam视频教程` | 2026-12-07 | [阅读原文](https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html) |
 | **[Cimatron 教程]** Cimatron E11 工厂实例视频教程（73 节）：七个日用品模具案例，分模＋刀路＋铜极全程实战 | `#CNC干货` | 2026-12-07 | [阅读原文](https://www.cnczxw.com/cimatron-e11-factory-cases.html) |
 | **[SolidWorks 教程]** 机械设计公差训练营课程 尺寸 / 形位公差 / 公差原则 / 尺寸链全解析 | `#公差原则` `#公差训练营` `#尺寸公差` `#尺寸链解算` `#形位公差` `#机械公差培训` `#机械设计公差课程` | 2026-12-06 | [阅读原文](https://www.cnczxw.com/mechanical-design-tolerance-training.html) |
 | **[Mastercam 教程]** Mastercam 2022 动态加工视频教程（9 节）：动态开粗·动态铣削·动态车削，送 2022 安装包与后处理 | `#CNC干货` | 2026-12-06 | [阅读原文](https://www.cnczxw.com/mastercam-2022-dynamic-machining.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 60款-长刀宝剑类-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/stp-drawing-44.html) |
 | **[其他软件练习图档]** 50款-钻头-倒角刀3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/stp-drawing-43.html) |
 | **[hypermill练习图档]** 50款-车床刀具+刀片模型(STP+hypermill格式)下载 | `#hypermill图档` `#STP模型` `#刀路图档` `#多轴刀路` `#多轴加工` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/hypermill-stp-drawing.html) |
-| **[其他软件练习图档]** 50款-气缸-液压缸-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/stp-drawing-42.html) |
