@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [SolidWorks 实战案例视频教程（94 节）：94 个建模实例逐个拆解，配参考图](https://www.cnczxw.com/solidworks-case-studies-94.html)
+
+<a href="https://www.cnczxw.com/solidworks-case-studies-94.html" target="_blank" title="SolidWorks 实战案例视频教程（94 节）：94 个建模实例逐个拆解，配参考图">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-solidworks-case-studies-94.jpg" width="300" alt="SolidWorks 实战案例视频教程（94 节）：94 个建模实例逐个拆解，配参考图 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：SolidWorks 教程
+* **📅 更新时间**：2026-12-09
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/solidworks-case-studies-94.html)**
+
+---
+
 ### 📌 [UGNX12机床仿真与搭建视频教程](https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html)
 
 <a href="https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html" target="_blank" title="UGNX12机床仿真与搭建视频教程">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包](https://www.cnczxw.com/cimatron-14-multiaxis.html)
-
-<a href="https://www.cnczxw.com/cimatron-14-multiaxis.html" target="_blank" title="Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-cimatron-14-multiaxis.jpg" width="300" alt="Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：Cimatron 教程
-* **📅 更新时间**：2026-12-08
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/cimatron-14-multiaxis.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[Cimatron 教程]** Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包 | `#CNC干货` | 2026-12-08 | [阅读原文](https://www.cnczxw.com/cimatron-14-multiaxis.html) |
 | **[Mastercam 教程]** mastercam产品零件、加工工艺实战视频教程 | `#mastercam视频教程` | 2026-12-07 | [阅读原文](https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html) |
 | **[Cimatron 教程]** Cimatron E11 工厂实例视频教程（73 节）：七个日用品模具案例，分模＋刀路＋铜极全程实战 | `#CNC干货` | 2026-12-07 | [阅读原文](https://www.cnczxw.com/cimatron-e11-factory-cases.html) |
 | **[SolidWorks 教程]** 机械设计公差训练营课程 尺寸 / 形位公差 / 公差原则 / 尺寸链全解析 | `#公差原则` `#公差训练营` `#尺寸公差` `#尺寸链解算` `#形位公差` `#机械公差培训` `#机械设计公差课程` | 2026-12-06 | [阅读原文](https://www.cnczxw.com/mechanical-design-tolerance-training.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 68套-各类加工夹具设计图档下载 | `#工装夹具` `#机械图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/fixture-drawing-2.html) |
 | **[其他软件练习图档]** 60款-长刀宝剑类-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/stp-drawing-44.html) |
 | **[其他软件练习图档]** 50款-钻头-倒角刀3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/stp-drawing-43.html) |
-| **[hypermill练习图档]** 50款-车床刀具+刀片模型(STP+hypermill格式)下载 | `#hypermill图档` `#STP模型` `#刀路图档` `#多轴刀路` `#多轴加工` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/hypermill-stp-drawing.html) |
