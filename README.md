@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [UG非标插件带刀路图档322套](https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html)
+
+<a href="https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html" target="_blank" title="UG非标插件带刀路图档322套">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-ug322.jpg" width="300" alt="UG非标插件带刀路图档322套 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：UG NX 教程
+* **📅 更新时间**：2026-12-10
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html)**
+
+---
+
 ### 📌 [UG NX 2512 安装教程：正式版 28 步详细安装步骤与常见报错解决](https://www.cnczxw.com/ug-nx-2512-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/ug-nx-2512-install-tutorial.html" target="_blank" title="UG NX 2512 安装教程：正式版 28 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [SolidWorks 2026 安装教程：SP0 详细安装步骤与常见报错解决](https://www.cnczxw.com/solidworks-2026-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/solidworks-2026-install-tutorial.html" target="_blank" title="SolidWorks 2026 安装教程：SP0 详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/solidworks-2026-install-cover.jpg" width="300" alt="SolidWorks 2026 安装教程：SP0 详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-09
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/solidworks-2026-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** SolidWorks 2026 安装教程：SP0 详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-09 | [阅读原文](https://www.cnczxw.com/solidworks-2026-install-tutorial.html) |
 | **[SolidWorks 教程]** SolidWorks 实战案例视频教程（94 节）：94 个建模实例逐个拆解，配参考图 | `#CNC干货` | 2026-12-09 | [阅读原文](https://www.cnczxw.com/solidworks-case-studies-94.html) |
 | **[UG NX 教程]** UGNX12机床仿真与搭建视频教程 | `#UG 机床代码仿真` `#UG 机床仿真` `#UG 机床搭建` | 2026-12-08 | [阅读原文](https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html) |
 | **[AutoCAD 教程]** 原价99元的AutoCAD2023零基础入门到精通视频教程 | `#安装教程` | 2026-12-08 | [阅读原文](https://www.cnczxw.com/autocad2023-beginner-to-mastery.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 800张-绝版3D绘图-练习图档下载 | `#机械图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/case-7.html) |
 | **[其他软件练习图档]** 200款-Mastercam2022-加工店异型五金件-带刀路图档下载 | `#200款Mastercam2022加工店异型五金件带刀路图档图档` `#200款Mastercam2022加工店异型五金件带刀路图档模型` `#200款Mastercam2022加工店异型五金件带刀路图档练习图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-8.html) |
 | **[其他软件练习图档]** 200张-机械标准模版图档-高清原版无水印下载 | `#200张机械标准模版图档高清原版无水印图档` `#200张机械标准模版图档高清原版无水印模型` `#200张机械标准模版图档高清原版无水印练习图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/drawing-files-14.html) |
-| **[其他软件练习图档]** 100张-数控铣世赛样题-无水印高清电子图档下载 | `#100张数控铣世赛样题无水印高清电子图档图档` `#100张数控铣世赛样题无水印高清电子图档模型` `#100张数控铣世赛样题无水印高清电子图档练习图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/drawing-files-11.html) |
