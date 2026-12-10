@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [SolidWorks 2020 全套视频教程（86 节）：草图·特征·钣金·焊件·装配·工程图一站学完](https://www.cnczxw.com/solidworks-2020-complete.html)
+
+<a href="https://www.cnczxw.com/solidworks-2020-complete.html" target="_blank" title="SolidWorks 2020 全套视频教程（86 节）：草图·特征·钣金·焊件·装配·工程图一站学完">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-solidworks-2020-complete.jpg" width="300" alt="SolidWorks 2020 全套视频教程（86 节）：草图·特征·钣金·焊件·装配·工程图一站学完 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：SolidWorks 教程
+* **📅 更新时间**：2026-12-10
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/solidworks-2020-complete.html)**
+
+---
+
 ### 📌 [SolidWorks 2026 安装教程：SP0 详细安装步骤与常见报错解决](https://www.cnczxw.com/solidworks-2026-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/solidworks-2026-install-tutorial.html" target="_blank" title="SolidWorks 2026 安装教程：SP0 详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [UGNX12机床仿真与搭建视频教程](https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html)
-
-<a href="https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html" target="_blank" title="UGNX12机床仿真与搭建视频教程">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/956-cover.png" width="300" alt="UGNX12机床仿真与搭建视频教程 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#UG 机床代码仿真 #UG 机床仿真 #UG 机床搭建
-* **📂 分类**：UG NX 教程
-* **📅 更新时间**：2026-12-08
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[UG NX 教程]** UGNX12机床仿真与搭建视频教程 | `#UG 机床代码仿真` `#UG 机床仿真` `#UG 机床搭建` | 2026-12-08 | [阅读原文](https://www.cnczxw.com/ugnx12-machine-simulation-building-tutorial.html) |
 | **[AutoCAD 教程]** 原价99元的AutoCAD2023零基础入门到精通视频教程 | `#安装教程` | 2026-12-08 | [阅读原文](https://www.cnczxw.com/autocad2023-beginner-to-mastery.html) |
 | **[Cimatron 教程]** Cimatron 14 多轴编程视频教程：2.5 轴到 5 轴全程，送后处理大全与 14 安装包 | `#CNC干货` | 2026-12-08 | [阅读原文](https://www.cnczxw.com/cimatron-14-multiaxis.html) |
 | **[Mastercam 教程]** mastercam产品零件、加工工艺实战视频教程 | `#mastercam视频教程` | 2026-12-07 | [阅读原文](https://www.cnczxw.com/mastercam-product-parts-machining-process-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 200张-机械标准模版图档-高清原版无水印下载 | `#200张机械标准模版图档高清原版无水印图档` `#200张机械标准模版图档高清原版无水印模型` `#200张机械标准模版图档高清原版无水印练习图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/drawing-files-14.html) |
 | **[其他软件练习图档]** 100张-数控铣世赛样题-无水印高清电子图档下载 | `#100张数控铣世赛样题无水印高清电子图档图档` `#100张数控铣世赛样题无水印高清电子图档模型` `#100张数控铣世赛样题无水印高清电子图档练习图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/drawing-files-11.html) |
 | **[其他软件练习图档]** 68套-各类加工夹具设计图档下载 | `#工装夹具` `#机械图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/fixture-drawing-2.html) |
-| **[其他软件练习图档]** 60款-长刀宝剑类-3D图档(STP+SW格式)下载 | `#STP模型` `#机械图档` | 2026-09-01 | [阅读原文](https://www.cnczxw.com/stp-drawing-44.html) |
