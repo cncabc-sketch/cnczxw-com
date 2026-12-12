@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [数控北哥机械识图零基础视频教程（29 节）：视图·符号·形位公差，配 25 张练习图纸](https://www.cnczxw.com/beige-drawing-reading.html)
+
+<a href="https://www.cnczxw.com/beige-drawing-reading.html" target="_blank" title="数控北哥机械识图零基础视频教程（29 节）：视图·符号·形位公差，配 25 张练习图纸">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-beige-drawing-reading.jpg" width="300" alt="数控北哥机械识图零基础视频教程（29 节）：视图·符号·形位公差，配 25 张练习图纸 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：AutoCAD 教程
+* **📅 更新时间**：2026-12-12
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/beige-drawing-reading.html)**
+
+---
+
 ### 📌 [VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决](https://www.cnczxw.com/vericut-96-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/vericut-96-install-tutorial.html" target="_blank" title="VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [UG非标插件带刀路图档322套](https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html)
-
-<a href="https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html" target="_blank" title="UG非标插件带刀路图档322套">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-ug322.jpg" width="300" alt="UG非标插件带刀路图档322套 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：UG NX 教程
-* **📅 更新时间**：2026-12-10
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[UG NX 教程]** UG非标插件带刀路图档322套 | `#CNC干货` | 2026-12-10 | [阅读原文](https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html) |
 | **[技术文章]** UG NX 2512 安装教程：正式版 28 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-10 | [阅读原文](https://www.cnczxw.com/ug-nx-2512-install-tutorial.html) |
 | **[SolidWorks 教程]** SolidWorks 2020 全套视频教程（86 节）：草图·特征·钣金·焊件·装配·工程图一站学完 | `#CNC干货` | 2026-12-10 | [阅读原文](https://www.cnczxw.com/solidworks-2020-complete.html) |
 | **[技术文章]** SolidWorks 2026 安装教程：SP0 详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-09 | [阅读原文](https://www.cnczxw.com/solidworks-2026-install-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 2024-多款真空吸盘-多工位气动虎钳-3D图档下载下载 | `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/case-4.html) |
 | **[其他软件练习图档]** 2024-6款老虎类-烟灰缸(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-22.html) |
 | **[其他软件练习图档]** 2024-3款女神摆件模型(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-21.html) |
-| **[其他软件练习图档]** 800张-绝版3D绘图-练习图档下载 | `#机械图档` | 2026-09-02 | [阅读原文](https://www.cnczxw.com/case-7.html) |
