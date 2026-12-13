@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Mastercam 2025 三轴视频教程（87 节）：送 2025 安装包与 27 个案例文件](https://www.cnczxw.com/beige-mastercam-2025-3axis.html)
+
+<a href="https://www.cnczxw.com/beige-mastercam-2025-3axis.html" target="_blank" title="Mastercam 2025 三轴视频教程（87 节）：送 2025 安装包与 27 个案例文件">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-mastercam-2025-3axis-clean.jpg" width="300" alt="Mastercam 2025 三轴视频教程（87 节）：送 2025 安装包与 27 个案例文件 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：Mastercam 教程
+* **📅 更新时间**：2026-12-13
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/beige-mastercam-2025-3axis.html)**
+
+---
+
 ### 📌 [PowerMill 2027 安装教程：13 步详细安装步骤与常见报错解决](https://www.cnczxw.com/powermill-2027-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/powermill-2027-install-tutorial.html" target="_blank" title="PowerMill 2027 安装教程：13 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决](https://www.cnczxw.com/vericut-96-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/vericut-96-install-tutorial.html" target="_blank" title="VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/vericut-96-install-cover.jpg" width="300" alt="VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-11
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/vericut-96-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-11 | [阅读原文](https://www.cnczxw.com/vericut-96-install-tutorial.html) |
 | **[SolidWorks 教程]** SolidWorks 2018 全套视频教程（199 节）：建模·曲面·钣金·装配动画·工程图·仿真，送安装包 | `#CNC干货` | 2026-12-11 | [阅读原文](https://www.cnczxw.com/solidworks-2018-complete.html) |
 | **[UG NX 教程]** UG非标插件带刀路图档322套 | `#CNC干货` | 2026-12-10 | [阅读原文](https://www.cnczxw.com/ug-nonstandard-plugin-toolpath-drawings-322.html) |
 | **[技术文章]** UG NX 2512 安装教程：正式版 28 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-10 | [阅读原文](https://www.cnczxw.com/ug-nx-2512-install-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 2024-生意兴隆-牌匾款模型(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-24.html) |
 | **[其他软件练习图档]** 2024-摆件-肌肉兔哥(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-23.html) |
 | **[其他软件练习图档]** 2024-多款真空吸盘-多工位气动虎钳-3D图档下载下载 | `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/case-4.html) |
-| **[其他软件练习图档]** 2024-6款老虎类-烟灰缸(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-22.html) |
