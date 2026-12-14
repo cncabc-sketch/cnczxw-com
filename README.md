@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [UG12 全套视频教程（96 节）：建模＋编程＋后处理，送 UG12 安装包](https://www.cnczxw.com/beige-ug12-complete.html)
+
+<a href="https://www.cnczxw.com/beige-ug12-complete.html" target="_blank" title="UG12 全套视频教程（96 节）：建模＋编程＋后处理，送 UG12 安装包">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-ug12-complete-clean.jpg" width="300" alt="UG12 全套视频教程（96 节）：建模＋编程＋后处理，送 UG12 安装包 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：UG NX 教程
+* **📅 更新时间**：2026-12-14
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/beige-ug12-complete.html)**
+
+---
+
 ### 📌 [Mastercam 2027 安装教程：中文正式版 31 步详细安装步骤与常见报错解决](https://www.cnczxw.com/mastercam-2027-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/mastercam-2027-install-tutorial.html" target="_blank" title="Mastercam 2027 安装教程：中文正式版 31 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [PowerMill 2027 安装教程：13 步详细安装步骤与常见报错解决](https://www.cnczxw.com/powermill-2027-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/powermill-2027-install-tutorial.html" target="_blank" title="PowerMill 2027 安装教程：13 步详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/powermill-2027-install-cover.jpg" width="300" alt="PowerMill 2027 安装教程：13 步详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-12
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/powermill-2027-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** PowerMill 2027 安装教程：13 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-12 | [阅读原文](https://www.cnczxw.com/powermill-2027-install-tutorial.html) |
 | **[AutoCAD 教程]** 数控北哥机械识图零基础视频教程（29 节）：视图·符号·形位公差，配 25 张练习图纸 | `#CNC干货` | 2026-12-12 | [阅读原文](https://www.cnczxw.com/beige-drawing-reading.html) |
 | **[技术文章]** VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-11 | [阅读原文](https://www.cnczxw.com/vericut-96-install-tutorial.html) |
 | **[SolidWorks 教程]** SolidWorks 2018 全套视频教程（199 节）：建模·曲面·钣金·装配动画·工程图·仿真，送安装包 | `#CNC干货` | 2026-12-11 | [阅读原文](https://www.cnczxw.com/solidworks-2018-complete.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 2024新款-壹亿硬币带国徽版(stp格式)下载 | `#STP模型` `#机械图档` | 2026-09-04 | [阅读原文](https://www.cnczxw.com/stp-drawing-25.html) |
 | **[其他软件练习图档]** 2024世界技能大赛-里昂世赛数铣-数车项目图纸下载 | `#机械图档` | 2026-09-04 | [阅读原文](https://www.cnczxw.com/drawing-files-20.html) |
 | **[其他软件练习图档]** 2024-生意兴隆-牌匾款模型(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-24.html) |
-| **[其他软件练习图档]** 2024-摆件-肌肉兔哥(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-23.html) |
