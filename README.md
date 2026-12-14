@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Creo 2027.2 安装教程：20 步详细安装步骤与常见报错解决](https://www.cnczxw.com/creo-2027-install-tutorial.html)
+
+<a href="https://www.cnczxw.com/creo-2027-install-tutorial.html" target="_blank" title="Creo 2027.2 安装教程：20 步详细安装步骤与常见报错解决">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/creo-2027-install-cover.jpg" width="300" alt="Creo 2027.2 安装教程：20 步详细安装步骤与常见报错解决 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：技术文章
+* **📅 更新时间**：2026-12-14
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/creo-2027-install-tutorial.html)**
+
+---
+
 ### 📌 [UG12 全套视频教程（96 节）：建模＋编程＋后处理，送 UG12 安装包](https://www.cnczxw.com/beige-ug12-complete.html)
 
 <a href="https://www.cnczxw.com/beige-ug12-complete.html" target="_blank" title="UG12 全套视频教程（96 节）：建模＋编程＋后处理，送 UG12 安装包">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [Mastercam 2025 三轴视频教程（87 节）：送 2025 安装包与 27 个案例文件](https://www.cnczxw.com/beige-mastercam-2025-3axis.html)
-
-<a href="https://www.cnczxw.com/beige-mastercam-2025-3axis.html" target="_blank" title="Mastercam 2025 三轴视频教程（87 节）：送 2025 安装包与 27 个案例文件">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-mastercam-2025-3axis-clean.jpg" width="300" alt="Mastercam 2025 三轴视频教程（87 节）：送 2025 安装包与 27 个案例文件 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：Mastercam 教程
-* **📅 更新时间**：2026-12-13
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/beige-mastercam-2025-3axis.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[Mastercam 教程]** Mastercam 2025 三轴视频教程（87 节）：送 2025 安装包与 27 个案例文件 | `#CNC干货` | 2026-12-13 | [阅读原文](https://www.cnczxw.com/beige-mastercam-2025-3axis.html) |
 | **[技术文章]** PowerMill 2027 安装教程：13 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-12 | [阅读原文](https://www.cnczxw.com/powermill-2027-install-tutorial.html) |
 | **[AutoCAD 教程]** 数控北哥机械识图零基础视频教程（29 节）：视图·符号·形位公差，配 25 张练习图纸 | `#CNC干货` | 2026-12-12 | [阅读原文](https://www.cnczxw.com/beige-drawing-reading.html) |
 | **[技术文章]** VERICUT 9.6 安装教程：34 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-11 | [阅读原文](https://www.cnczxw.com/vericut-96-install-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** 2024最新-6款凤凰牡丹类-烟灰缸(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-04 | [阅读原文](https://www.cnczxw.com/stp-drawing-26.html) |
 | **[其他软件练习图档]** 2024新款-壹亿硬币带国徽版(stp格式)下载 | `#STP模型` `#机械图档` | 2026-09-04 | [阅读原文](https://www.cnczxw.com/stp-drawing-25.html) |
 | **[其他软件练习图档]** 2024世界技能大赛-里昂世赛数铣-数车项目图纸下载 | `#机械图档` | 2026-09-04 | [阅读原文](https://www.cnczxw.com/drawing-files-20.html) |
-| **[其他软件练习图档]** 2024-生意兴隆-牌匾款模型(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-03 | [阅读原文](https://www.cnczxw.com/stp-drawing-24.html) |
