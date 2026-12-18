@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Inventor 2017 三维建模视频教程（30 节）：零件·装配·工程图全程，送 2017 安装包与课程素材](https://www.cnczxw.com/inventor-2017-3d-modeling.html)
+
+<a href="https://www.cnczxw.com/inventor-2017-3d-modeling.html" target="_blank" title="Inventor 2017 三维建模视频教程（30 节）：零件·装配·工程图全程，送 2017 安装包与课程素材">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-inventor-2017-3d-modeling.jpg" width="300" alt="Inventor 2017 三维建模视频教程（30 节）：零件·装配·工程图全程，送 2017 安装包与课程素材 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：机械设计教程
+* **📅 更新时间**：2026-12-18
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/inventor-2017-3d-modeling.html)**
+
+---
+
 ### 📌 [PartMaker 2027 安装教程：13 步详细安装步骤与常见报错解决](https://www.cnczxw.com/partmaker-2027-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/partmaker-2027-install-tutorial.html" target="_blank" title="PartMaker 2027 安装教程：13 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [UG NX 2606 安装教程：Designcenter 2606 正式版28步与报错解决](https://www.cnczxw.com/ug-nx-2606-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/ug-nx-2606-install-tutorial.html" target="_blank" title="UG NX 2606 安装教程：Designcenter 2606 正式版28步与报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/ug-nx-2606-install-cover.jpg" width="300" alt="UG NX 2606 安装教程：Designcenter 2606 正式版28步与报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-16
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug-nx-2606-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** UG NX 2606 安装教程：Designcenter 2606 正式版28步与报错解决 | `#CNC干货` | 2026-12-16 | [阅读原文](https://www.cnczxw.com/ug-nx-2606-install-tutorial.html) |
 | **[加工中心教程]** 加工中心操机视频教程（70 节）：量具·装夹·打表·分中·对刀全流程 | `#CNC干货` | 2026-12-16 | [阅读原文](https://www.cnczxw.com/beige-machining-operation.html) |
 | **[技术文章]** ESPRIT EDGE 2025 安装教程：20 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-15 | [阅读原文](https://www.cnczxw.com/esprit-2025-install-tutorial.html) |
 | **[加工中心教程]** 加工中心手编视频教程（38 节）：G 代码手动编程，送斯沃模拟机床 | `#CNC干货` | 2026-12-15 | [阅读原文](https://www.cnczxw.com/beige-machining-manual-programming.html) |
@@ -158,4 +159,3 @@
 | **[其他软件练习图档]** Mastecam2024-黑神话三轴完整上机刀路下载 | `#机械图档` | 2026-09-05 | [阅读原文](https://www.cnczxw.com/drawing-files-21.html) |
 | **[hypermill练习图档]** hypermill刀路转UG刀轨工具下载 | `#hypermill图档` `#NX刀路` `#UG图档` `#刀路图档` `#多轴刀路` | 2026-09-05 | [阅读原文](https://www.cnczxw.com/ug-hypermill-toolpath-drawing.html) |
 | **[其他软件练习图档]** 2024网红图档-千分尺方中方(STP格式)+方中球图档(MC刀路)下载 | `#STP模型` `#刀路图档` `#机械图档` | 2026-09-05 | [阅读原文](https://www.cnczxw.com/stp-toolpath-drawing.html) |
-| **[其他软件练习图档]** 2024网红-平衡蜻蜓模型(STP格式)下载 | `#STP模型` `#机械图档` | 2026-09-05 | [阅读原文](https://www.cnczxw.com/stp-drawing-30.html) |
