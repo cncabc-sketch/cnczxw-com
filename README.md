@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [NREC 2026 中文版安装教程：MAX-PAC 2026.1 共 17 步详细安装步骤与常见报错解决](https://www.cnczxw.com/nrec-2026-install-tutorial.html)
+
+<a href="https://www.cnczxw.com/nrec-2026-install-tutorial.html" target="_blank" title="NREC 2026 中文版安装教程：MAX-PAC 2026.1 共 17 步详细安装步骤与常见报错解决">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/nrec-2026-install-cover.jpg" width="300" alt="NREC 2026 中文版安装教程：MAX-PAC 2026.1 共 17 步详细安装步骤与常见报错解决 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：技术文章
+* **📅 更新时间**：2026-12-19
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/nrec-2026-install-tutorial.html)**
+
+---
+
 ### 📌 [WorkNC 2020 三轴四轴五轴视频教程（120 节主课）：基础技巧＋五轴，送安装包与后处理大全](https://www.cnczxw.com/worknc-2020-5axis-complete.html)
 
 <a href="https://www.cnczxw.com/worknc-2020-5axis-complete.html" target="_blank" title="WorkNC 2020 三轴四轴五轴视频教程（120 节主课）：基础技巧＋五轴，送安装包与后处理大全">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [Inventor 2017 三维建模视频教程（30 节）：零件·装配·工程图全程，送 2017 安装包与课程素材](https://www.cnczxw.com/inventor-2017-3d-modeling.html)
-
-<a href="https://www.cnczxw.com/inventor-2017-3d-modeling.html" target="_blank" title="Inventor 2017 三维建模视频教程（30 节）：零件·装配·工程图全程，送 2017 安装包与课程素材">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-inventor-2017-3d-modeling.jpg" width="300" alt="Inventor 2017 三维建模视频教程（30 节）：零件·装配·工程图全程，送 2017 安装包与课程素材 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：机械设计教程
-* **📅 更新时间**：2026-12-18
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/inventor-2017-3d-modeling.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[机械设计教程]** Inventor 2017 三维建模视频教程（30 节）：零件·装配·工程图全程，送 2017 安装包与课程素材 | `#CNC干货` | 2026-12-18 | [阅读原文](https://www.cnczxw.com/inventor-2017-3d-modeling.html) |
 | **[技术文章]** PartMaker 2027 安装教程：13 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-17 | [阅读原文](https://www.cnczxw.com/partmaker-2027-install-tutorial.html) |
 | **[Mastercam 教程]** Mastercam 9.1 手板编程视频教程：编程基础·流程·技巧＋PROE 拆图，带 30 个经典实例图档 | `#CNC干货` | 2026-12-17 | [阅读原文](https://www.cnczxw.com/mastercam-91-prototype-programming.html) |
 | **[技术文章]** UG NX 2606 安装教程：Designcenter 2606 正式版28步与报错解决 | `#CNC干货` | 2026-12-16 | [阅读原文](https://www.cnczxw.com/ug-nx-2606-install-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[mastercam练习图档]** Mastercam2022-2025钢料铝件刀路模版下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-06 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-11.html) |
 | **[mastercam练习图档]** Mastercam2022 国徽版1亿硬币刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-06 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-10.html) |
 | **[mastercam练习图档]** Mastercam2022 发财牛 五轴上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#多轴加工` `#机械图档` | 2026-09-06 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-9.html) |
-| **[其他软件练习图档]** Mastecam2024-黑神话三轴完整上机刀路下载 | `#机械图档` | 2026-09-05 | [阅读原文](https://www.cnczxw.com/drawing-files-21.html) |
