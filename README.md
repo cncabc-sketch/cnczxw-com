@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [WorkNC 2020 三轴四轴五轴视频教程（120 节主课）：基础技巧＋五轴，送安装包与后处理大全](https://www.cnczxw.com/worknc-2020-5axis-complete.html)
+
+<a href="https://www.cnczxw.com/worknc-2020-5axis-complete.html" target="_blank" title="WorkNC 2020 三轴四轴五轴视频教程（120 节主课）：基础技巧＋五轴，送安装包与后处理大全">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/cover-worknc-2020-5axis-complete.jpg" width="300" alt="WorkNC 2020 三轴四轴五轴视频教程（120 节主课）：基础技巧＋五轴，送安装包与后处理大全 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：WorkNC 教程
+* **📅 更新时间**：2026-12-19
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/worknc-2020-5axis-complete.html)**
+
+---
+
 ### 📌 [三丰 MCOSMOS 3.0 脱机版安装教程：15 步详细安装步骤与常见报错解决](https://www.cnczxw.com/mcosmos-30-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/mcosmos-30-install-tutorial.html" target="_blank" title="三丰 MCOSMOS 3.0 脱机版安装教程：15 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [PartMaker 2027 安装教程：13 步详细安装步骤与常见报错解决](https://www.cnczxw.com/partmaker-2027-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/partmaker-2027-install-tutorial.html" target="_blank" title="PartMaker 2027 安装教程：13 步详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/partmaker-2027-install-cover.jpg" width="300" alt="PartMaker 2027 安装教程：13 步详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-17
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/partmaker-2027-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** PartMaker 2027 安装教程：13 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-17 | [阅读原文](https://www.cnczxw.com/partmaker-2027-install-tutorial.html) |
 | **[Mastercam 教程]** Mastercam 9.1 手板编程视频教程：编程基础·流程·技巧＋PROE 拆图，带 30 个经典实例图档 | `#CNC干货` | 2026-12-17 | [阅读原文](https://www.cnczxw.com/mastercam-91-prototype-programming.html) |
 | **[技术文章]** UG NX 2606 安装教程：Designcenter 2606 正式版28步与报错解决 | `#CNC干货` | 2026-12-16 | [阅读原文](https://www.cnczxw.com/ug-nx-2606-install-tutorial.html) |
 | **[加工中心教程]** 加工中心操机视频教程（70 节）：量具·装夹·打表·分中·对刀全流程 | `#CNC干货` | 2026-12-16 | [阅读原文](https://www.cnczxw.com/beige-machining-operation.html) |
@@ -158,4 +159,3 @@
 | **[mastercam练习图档]** Mastercam2022 国徽版1亿硬币刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-06 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-10.html) |
 | **[mastercam练习图档]** Mastercam2022 发财牛 五轴上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#多轴加工` `#机械图档` | 2026-09-06 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-9.html) |
 | **[其他软件练习图档]** Mastecam2024-黑神话三轴完整上机刀路下载 | `#机械图档` | 2026-09-05 | [阅读原文](https://www.cnczxw.com/drawing-files-21.html) |
-| **[hypermill练习图档]** hypermill刀路转UG刀轨工具下载 | `#hypermill图档` `#NX刀路` `#UG图档` `#刀路图档` `#多轴刀路` | 2026-09-05 | [阅读原文](https://www.cnczxw.com/ug-hypermill-toolpath-drawing.html) |
