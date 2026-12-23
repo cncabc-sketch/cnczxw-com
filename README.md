@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [PC-DMIS 2023.2 脱机版安装教程：25步图解与报错解决](https://www.cnczxw.com/pcdmis-2023-install-tutorial.html)
+
+<a href="https://www.cnczxw.com/pcdmis-2023-install-tutorial.html" target="_blank" title="PC-DMIS 2023.2 脱机版安装教程：25步图解与报错解决">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/pcdmis-2023-install-cover.jpg" width="300" alt="PC-DMIS 2023.2 脱机版安装教程：25步图解与报错解决 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：技术文章
+* **📅 更新时间**：2026-12-23
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/pcdmis-2023-install-tutorial.html)**
+
+---
+
 ### 📌 [CAXA 2026 工艺图表安装教程：14步图解与报错解决](https://www.cnczxw.com/caxa-2026-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/caxa-2026-install-tutorial.html" target="_blank" title="CAXA 2026 工艺图表安装教程：14步图解与报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [UG NX 2612 安装教程：Designcenter 2612 正式版35步与报错解决](https://www.cnczxw.com/ug-nx-2612-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/ug-nx-2612-install-tutorial.html" target="_blank" title="UG NX 2612 安装教程：Designcenter 2612 正式版35步与报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/ug-nx-2612-install-cover.jpg" width="300" alt="UG NX 2612 安装教程：Designcenter 2612 正式版35步与报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-20
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug-nx-2612-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** UG NX 2612 安装教程：Designcenter 2612 正式版35步与报错解决 | `#CNC干货` | 2026-12-20 | [阅读原文](https://www.cnczxw.com/ug-nx-2612-install-tutorial.html) |
 | **[WorkNC 教程]** WorkNC 模具实战案例视频教程：6 套完整编程流程精讲 | `#CNC干货` | 2026-12-20 | [阅读原文](https://www.cnczxw.com/worknc-mold-case-practice.html) |
 | **[技术文章]** NREC 2026 中文版安装教程：MAX-PAC 2026.1 共 17 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-19 | [阅读原文](https://www.cnczxw.com/nrec-2026-install-tutorial.html) |
 | **[WorkNC 教程]** WorkNC 2020 三轴四轴五轴视频教程（120 节主课）：基础技巧＋五轴，送安装包与后处理大全 | `#CNC干货` | 2026-12-19 | [阅读原文](https://www.cnczxw.com/worknc-2020-5axis-complete.html) |
@@ -158,4 +159,3 @@
 | **[mastercam练习图档]** Mastercam2022-大肚弥勒佛-车铣复合上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-07 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-16.html) |
 | **[mastercam练习图档]** Mastercam2022-大力神杯-刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-07 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-15.html) |
 | **[mastercam练习图档]** Mastercam2022-劳斯莱斯小金人-车铣复合上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-07 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-14.html) |
-| **[mastercam练习图档]** Mastercam2022-公主小希-车铣上机刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-06 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-12.html) |
