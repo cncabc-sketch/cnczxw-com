@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [Creo 12.0 安装教程：21 步详细安装步骤与常见报错解决](https://www.cnczxw.com/creo-12-install-tutorial.html)
+
+<a href="https://www.cnczxw.com/creo-12-install-tutorial.html" target="_blank" title="Creo 12.0 安装教程：21 步详细安装步骤与常见报错解决">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/creo-12-install-cover.jpg" width="300" alt="Creo 12.0 安装教程：21 步详细安装步骤与常见报错解决 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：技术文章
+* **📅 更新时间**：2026-12-28
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/creo-12-install-tutorial.html)**
+
+---
+
 ### 📌 [PowerMill 2024 安装教程：13 步详细安装步骤与常见报错解决](https://www.cnczxw.com/powermill-2024-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/powermill-2024-install-tutorial.html" target="_blank" title="PowerMill 2024 安装教程：13 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [VERICUT 9.4 安装教程：34 步详细安装步骤与常见报错解决](https://www.cnczxw.com/vericut-94-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/vericut-94-install-tutorial.html" target="_blank" title="VERICUT 9.4 安装教程：34 步详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/vericut-94-install-cover.jpg" width="300" alt="VERICUT 9.4 安装教程：34 步详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-26
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/vericut-94-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** VERICUT 9.4 安装教程：34 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-26 | [阅读原文](https://www.cnczxw.com/vericut-94-install-tutorial.html) |
 | **[技术文章]** Creo 10.0 安装教程：21 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-25 | [阅读原文](https://www.cnczxw.com/creo-10-install-tutorial.html) |
 | **[技术文章]** ANCA 安卡 ToolRoom RN33.2 中文版安装教程：iGrind 23步图解与报错解决 | `#CNC干货` | 2026-12-24 | [阅读原文](https://www.cnczxw.com/anca-rn332-install-tutorial.html) |
 | **[技术文章]** PC-DMIS 2023.2 脱机版安装教程：25步图解与报错解决 | `#CNC干货` | 2026-12-23 | [阅读原文](https://www.cnczxw.com/pcdmis-2023-install-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[mastercam练习图档]** Mastercam2023-龙头-多轴上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#多轴加工` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-22.html) |
 | **[mastercam练习图档]** Mastercam2022-龙头-车铣完整上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-21.html) |
 | **[mastercam练习图档]** Mastercam2022-黑神话悟空-四轴上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-20.html) |
-| **[mastercam练习图档]** Mastercam2022-金运招福发财猫-车铣复合刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-19.html) |
