@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [UG12.0编程视频教程（136节）：梁老师建模绘图＋四阶段编程＋综合案例](https://www.cnczxw.com/ug12-liang-programming-course.html)
+
+<a href="https://www.cnczxw.com/ug12-liang-programming-course.html" target="_blank" title="UG12.0编程视频教程（136节）：梁老师建模绘图＋四阶段编程＋综合案例">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/jc90-cover.jpg" width="300" alt="UG12.0编程视频教程（136节）：梁老师建模绘图＋四阶段编程＋综合案例 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：UG NX 教程
+* **📅 更新时间**：2026-12-30
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug12-liang-programming-course.html)**
+
+---
+
 ### 📌 [PowerMill 2026 安装教程：12 步详细安装步骤与常见报错解决](https://www.cnczxw.com/powermill-2026-install-tutorial.html)
 
 <a href="https://www.cnczxw.com/powermill-2026-install-tutorial.html" target="_blank" title="PowerMill 2026 安装教程：12 步详细安装步骤与常见报错解决">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [PowerMill 2024 安装教程：13 步详细安装步骤与常见报错解决](https://www.cnczxw.com/powermill-2024-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/powermill-2024-install-tutorial.html" target="_blank" title="PowerMill 2024 安装教程：13 步详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/powermill-2024-install-cover.jpg" width="300" alt="PowerMill 2024 安装教程：13 步详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-27
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/powermill-2024-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** PowerMill 2024 安装教程：13 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-27 | [阅读原文](https://www.cnczxw.com/powermill-2024-install-tutorial.html) |
 | **[Mastercam 教程]** Mastercam视频教程合集：车床·三轴·四轴·五轴·车铣复合·后处理，8套打包 | `#CNC干货` | 2026-12-26 | [阅读原文](https://www.cnczxw.com/mastercam-bundle.html) |
 | **[技术文章]** VERICUT 9.4 安装教程：34 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-26 | [阅读原文](https://www.cnczxw.com/vericut-94-install-tutorial.html) |
 | **[技术文章]** Creo 10.0 安装教程：21 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-25 | [阅读原文](https://www.cnczxw.com/creo-10-install-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[mastercam练习图档]** Mastercam2024+UG12-吉祥如意双鱼摆台刀路图下载 | `#Mastercam刀路` `#Mastercam图档` `#NX刀路` `#UG图档` `#刀路图档` | 2026-09-09 | [阅读原文](https://www.cnczxw.com/ug-mastercam-toolpath-drawing.html) |
 | **[mastercam练习图档]** Mastercam2024 网红-年年有鱼摆件-三轴刀路上机图档下载 | `#Mastercam刀路` `#Mastercam图档` `#刀路图档` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-toolpath-drawing-3.html) |
 | **[mastercam练习图档]** Mastercam2023-龙头-多轴上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#多轴加工` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-22.html) |
-| **[mastercam练习图档]** Mastercam2022-龙头-车铣完整上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-21.html) |
