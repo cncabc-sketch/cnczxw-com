@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [UG NX 2506 安装教程：14 步详细安装步骤与常见报错解决](https://www.cnczxw.com/ug-nx-2506-install-tutorial.html)
+
+<a href="https://www.cnczxw.com/ug-nx-2506-install-tutorial.html" target="_blank" title="UG NX 2506 安装教程：14 步详细安装步骤与常见报错解决">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/ug-nx-2506-install-cover.jpg" width="300" alt="UG NX 2506 安装教程：14 步详细安装步骤与常见报错解决 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10001 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：技术文章
+* **📅 更新时间**：2026-12-30
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug-nx-2506-install-tutorial.html)**
+
+---
+
 ### 📌 [UG运动仿真视频教程（39节）：装配＋运动副齿轮副＋发动机实战](https://www.cnczxw.com/ug-assembly-motion-simulation-course.html)
 
 <a href="https://www.cnczxw.com/ug-assembly-motion-simulation-course.html" target="_blank" title="UG运动仿真视频教程（39节）：装配＋运动副齿轮副＋发动机实战">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [PowerMill 2026 安装教程：12 步详细安装步骤与常见报错解决](https://www.cnczxw.com/powermill-2026-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/powermill-2026-install-tutorial.html" target="_blank" title="PowerMill 2026 安装教程：12 步详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/powermill-2026-install-cover.jpg" width="300" alt="PowerMill 2026 安装教程：12 步详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10000 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-29
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/powermill-2026-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** PowerMill 2026 安装教程：12 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-29 | [阅读原文](https://www.cnczxw.com/powermill-2026-install-tutorial.html) |
 | **[技术文章]** Creo 12.0 安装教程：21 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-28 | [阅读原文](https://www.cnczxw.com/creo-12-install-tutorial.html) |
 | **[技术文章]** PowerMill 2024 安装教程：13 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-27 | [阅读原文](https://www.cnczxw.com/powermill-2024-install-tutorial.html) |
 | **[Mastercam 教程]** Mastercam视频教程合集：车床·三轴·四轴·五轴·车铣复合·后处理，8套打包 | `#CNC干货` | 2026-12-26 | [阅读原文](https://www.cnczxw.com/mastercam-bundle.html) |
@@ -158,4 +159,3 @@
 | **[mastercam练习图档]** Mastercam2024-八骏图-上机刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-09 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-25.html) |
 | **[mastercam练习图档]** Mastercam2024-6款生肖吊牌-虎-蛇-马-羊-兔-牛-刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-09 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-24.html) |
 | **[mastercam练习图档]** Mastercam2024+UG12-吉祥如意双鱼摆台刀路图下载 | `#Mastercam刀路` `#Mastercam图档` `#NX刀路` `#UG图档` `#刀路图档` | 2026-09-09 | [阅读原文](https://www.cnczxw.com/ug-mastercam-toolpath-drawing.html) |
-| **[mastercam练习图档]** Mastercam2024 网红-年年有鱼摆件-三轴刀路上机图档下载 | `#Mastercam刀路` `#Mastercam图档` `#刀路图档` `#机械图档` | 2026-09-08 | [阅读原文](https://www.cnczxw.com/mastercam-toolpath-drawing-3.html) |
