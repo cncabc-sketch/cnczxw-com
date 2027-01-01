@@ -3,6 +3,24 @@
 
 ## ✨ 最新推荐 (Top 3)
 
+### 📌 [PowerMill 2023 安装教程：8 步详细安装步骤与常见报错解决](https://www.cnczxw.com/powermill-2023-install-tutorial.html)
+
+<a href="https://www.cnczxw.com/powermill-2023-install-tutorial.html" target="_blank" title="PowerMill 2023 安装教程：8 步详细安装步骤与常见报错解决">
+  <img src="https://www.cnczxw.com/wp-content/uploads/2027/01/powermill-2023-install-cover.jpg" width="300" alt="PowerMill 2023 安装教程：8 步详细安装步骤与常见报错解决 - CNC教程">
+</a>
+
+> **📖 极客解析**：
+> 网络错误：cURL error 28: Connection timeout after 10000 ms
+
+* **🏷️ 核心话题**：#CNC干货
+* **📂 分类**：技术文章
+* **📅 更新时间**：2027-01-01
+
+---
+🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/powermill-2023-install-tutorial.html)**
+
+---
+
 ### 📌 [VERICUT 德玛吉 DMU50V BC 五轴仿真文件（海德汉 iTNC530 · 带示例程序）](https://www.cnczxw.com/e010-vericut-dmu50v-simulation.html)
 
 <a href="https://www.cnczxw.com/e010-vericut-dmu50v-simulation.html" target="_blank" title="VERICUT 德玛吉 DMU50V BC 五轴仿真文件（海德汉 iTNC530 · 带示例程序）">
@@ -39,28 +57,11 @@
 
 ---
 
-### 📌 [UG NX 2506 安装教程：14 步详细安装步骤与常见报错解决](https://www.cnczxw.com/ug-nx-2506-install-tutorial.html)
-
-<a href="https://www.cnczxw.com/ug-nx-2506-install-tutorial.html" target="_blank" title="UG NX 2506 安装教程：14 步详细安装步骤与常见报错解决">
-  <img src="https://www.cnczxw.com/wp-content/uploads/2026/12/ug-nx-2506-install-cover.jpg" width="300" alt="UG NX 2506 安装教程：14 步详细安装步骤与常见报错解决 - CNC教程">
-</a>
-
-> **📖 极客解析**：
-> 网络错误：cURL error 28: Connection timeout after 10001 ms
-
-* **🏷️ 核心话题**：#CNC干货
-* **📂 分类**：技术文章
-* **📅 更新时间**：2026-12-30
-
----
-🔥 **[点击这里，直达官网获取完整图文与配套图档 👉](https://www.cnczxw.com/ug-nx-2506-install-tutorial.html)**
-
----
-
 ## 🗄️ 历史教程资源归档
 
 | 文章标题 (含分类) | 关键词标签 | 发布时间 | 官方直达 |
 | :--- | :--- | :--- | :--- |
+| **[技术文章]** UG NX 2506 安装教程：14 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-30 | [阅读原文](https://www.cnczxw.com/ug-nx-2506-install-tutorial.html) |
 | **[UG NX 教程]** UG运动仿真视频教程（39节）：装配＋运动副齿轮副＋发动机实战 | `#CNC干货` | 2026-12-30 | [阅读原文](https://www.cnczxw.com/ug-assembly-motion-simulation-course.html) |
 | **[UG NX 教程]** UG12.0编程视频教程（136节）：梁老师建模绘图＋四阶段编程＋综合案例 | `#CNC干货` | 2026-12-30 | [阅读原文](https://www.cnczxw.com/ug12-liang-programming-course.html) |
 | **[技术文章]** PowerMill 2026 安装教程：12 步详细安装步骤与常见报错解决 | `#CNC干货` | 2026-12-29 | [阅读原文](https://www.cnczxw.com/powermill-2026-install-tutorial.html) |
@@ -158,4 +159,3 @@
 | **[mastercam练习图档]** Mastercam2024-暴力熊-三轴上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#刀路图档` `#机械图档` | 2026-09-10 | [阅读原文](https://www.cnczxw.com/mastercam-toolpath-drawing-4.html) |
 | **[mastercam练习图档]** Mastercam2024-工艺品-2款小公主-车铣复合刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-09 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-27.html) |
 | **[mastercam练习图档]** Mastercam2024-劳斯莱斯小金人-三轴上机刀路下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-09 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-26.html) |
-| **[mastercam练习图档]** Mastercam2024-八骏图-上机刀路图档下载 | `#Mastercam刀路` `#Mastercam图档` `#机械图档` | 2026-09-09 | [阅读原文](https://www.cnczxw.com/mastercam-drawing-files-25.html) |
